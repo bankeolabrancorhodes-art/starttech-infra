@@ -1,0 +1,28 @@
+﻿# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+terraform.tfvars
+*.auto.tfvars
+
+# Keep the example configuration
+!terraform.tfvars.example
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+kubeconfig
+secrets.yaml
+*.secret.yaml
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
